@@ -1,0 +1,11 @@
+:root{--bg:#eff7f7;--paper:white;--ink:#033a46;--key:#005363;--on:white;--line:#9ebec3;--other:#bd4705;--target:#7650b8;--r:16px;}
+
+header{background:#003744;padding:.6rem 4%}header a{color:white}header button,header .btn,.direita button{background:#ff944d;color:#132d30}
+.auth-layout,.hero{padding:6%;background:linear-gradient(130deg,#003845 55%,#075361 55% 74%,#ef792e 74% 78%,#004756 78%);border-radius:16px}
+.auth-intro{background:#003845;padding:1rem;border-radius:16px}.hero,.auth-intro,.auth-intro .eyebrow,.hero .eyebrow{color:white}
+.stat span:before{content:"◈";color:var(--other);margin-right:.5rem}
+.stat:nth-child(2) span:before{content:"◴"}.stat:nth-child(3) span:before{content:"◎"}
+.item{padding:0 0 1rem;overflow:hidden}.item img{height:260px;background:#002e38}.item p,.item .linha{padding:0 1rem}
+@media(min-width:940px){.grid{grid-template-columns:1fr 1.4fr}.form-medicao{grid-template-columns:1fr}}
+
+.auth-intro{background:#003845}.hero{background:linear-gradient(135deg,#003845 85%,#ff944d 85%)}

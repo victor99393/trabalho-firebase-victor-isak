@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block titulo %}Meu Painel · Forma+{% endblock %}
+{% block head %}<script src="/static/js/chart.js"></script>{% endblock %}
+{% block conteudo %}
+<p class="eyebrow">Forma+ · Área privada</p>
+<h1>Comparativo · {{ usuario.nome }}</h1>
+<p>Para esta atividade, use dados de adultos fictícios e imagens de exemplo.</p>
+<p><a href="#registrar">Registrar medição ↓</a> · <a href="#timeline">Consultar fotos ↓</a></p>
+{% include 'indicadores.html' %}
+<p id="comparacao">Últimos dois registros · {% if extra %}Diferença de peso {{ extra.peso }} kg · Diferença de IMC {{ extra.imc }}{% else %}A comparação aparece após a segunda medição.{% endif %}</p><div class="grid">{% include 'medicao.html' %}
+{% include 'grafico.html' %}
+</div>{% include 'metas.html' %}
+{% include 'fotos.html' %}
+<script type="application/json" id="dados-grafico">{{ dados_grafico|tojson }}</script>
+{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/charts.js') }}"></script>{% endblock %}
